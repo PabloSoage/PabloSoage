@@ -42,6 +42,9 @@ My technical background extends beyond standard software development. I approach
 
 If one of these is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/pablosoage) or [sponsor me on GitHub](https://github.com/sponsors/PabloSoage).
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF6433?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/pablosoage)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/PabloSoage)
+
 ## Tech Stack & Tooling
 
 * **Languages:** [`C`](https://github.com/PabloSoage/C-Flex-Bison-HTML-Parser), [`Rust`](https://github.com/PabloSoage/Rustify), [`Python`](https://github.com/PabloSoage/NeuroSync-Framework), [`Jython`](https://github.com/PabloSoage/Denso-ECU-Toolkit), `Julia`, `Java`, [`OCaml`](https://github.com/PabloSoage/OCaml-Lambda-Interpreter), `SQL`, `Kotlin`, [`Clingo/Telingo`](https://github.com/PabloSoage/ASP-Constraint-Solvers), `Bash/PowerShell` *(currently expanding into `C++` & [`Verilog/SystemVerilog`](https://github.com/PabloSoage/scanner64))*.
