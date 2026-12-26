@@ -40,7 +40,7 @@ My technical background extends beyond standard software development. I approach
 * **[Rustify](https://github.com/PabloSoage/Rustify):** A music player for Android, Windows, Linux, macOS, iOS and the web: one native **Rust core** under one Compose Multiplatform interface.
 * **[opendash](https://github.com/PabloSoage/opendash):** An Android diagnostic app for the Scanmatik SM3, built on an undocumented Wi-Fi protocol recovered from packet captures and **confirmed against a live vehicle**. Real CAN filters, live data, and an ELM327 bridge so any existing OBD app can drive the device.
 
-If one of these is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/pablosoage).
+If one of these is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/pablosoage) or [sponsor me on GitHub](https://github.com/sponsors/PabloSoage).
 
 ## Tech Stack & Tooling
 
